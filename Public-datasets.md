@@ -24,3 +24,4 @@ A list of public available singing voice datasets.
 |[Alex Floarea](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|√|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
+|[TIGER](https://drive.google.com/file/d/1sqvjmGzkpEg3VsG4z2idAZmq0d8s6Odu/view?usp=sharing)|√|
