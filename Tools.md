@@ -1,4 +1,4 @@
-This page collects tools related to diffsinger.
+This page collects tools related to diffsinger. Feel free to add your diffsinger-related tools into this page.
 ## For end users
 #### OpenUtau
 https://github.com/stakira/openutau
