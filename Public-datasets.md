@@ -1,4 +1,4 @@
-A list of public available singing voice datasets.
+A list of public available singing voice datasets. Feel free to add your dataset into this page.
 ## Japanese
 |English name|Native name|Has phoneme-level label|
 |-|-|-|
