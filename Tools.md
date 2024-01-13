@@ -32,12 +32,12 @@ Script to convert CMU style pronunciation dictionary into a dsdict.yaml file for
 #### nnsvs-db-converter
 https://github.com/UtaUtaUtau/nnsvs-db-converter
 
-Convert NNSVS DBs to Diffsinger (without the NNSVS Python Library)
+Convert NNSVS DBs to Diffsinger dataset (without the NNSVS Python Library)
 
 #### genon2wavlab
 https://github.com/speedywater/genon2wavlab/
 
-Convert UTAU voicebanks to diffsinger
+Convert UTAU voicebanks to Diffsinger dataset
 
 #### ColorSplitter
 https://github.com/KakaruHayate/ColorSplitter
