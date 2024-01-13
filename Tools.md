@@ -24,11 +24,6 @@ a handful of python scripts that help us with some needs when creating databases
 
 Some of these scripts are: Bach replace, Lab Slur remove, Pau SP br AP
 
-#### singing_db_timer
-https://github.com/spicytigermeat/singing_db_timer
-
-A tool to time Singing Databases seperated by folders.
-
 #### cmu2dsdict
 https://github.com/spicytigermeat/cmu2dsdict
 
@@ -38,6 +33,11 @@ Script to convert CMU style pronunciation dictionary into a dsdict.yaml file for
 https://github.com/UtaUtaUtau/nnsvs-db-converter
 
 Convert NNSVS DBs to Diffsinger (without the NNSVS Python Library)
+
+#### genon2wavlab
+https://github.com/speedywater/genon2wavlab/
+
+Convert UTAU voicebanks to diffsinger
 
 #### ColorSplitter
 https://github.com/KakaruHayate/ColorSplitter
