@@ -43,3 +43,8 @@ Convert UTAU voicebanks to Diffsinger dataset
 https://github.com/KakaruHayate/ColorSplitter
 
 Categorize voice samples from a single speaker by timbre
+
+#### DiffSinger_colab_notebook_MLo7
+https://github.com/MLo7Ghinsan/DiffSinger_colab_notebook_MLo7
+
+A jupyter notebook for training diffsinger voicebanks on Google Colab
