@@ -7,6 +7,11 @@ A singing synthesizer platform with diffsinger support
 
 See [here](https://github.com/stakira/OpenUtau/wiki/DiffSinger-support) for setting up openutau to use diffsinger voicebanks.
 
+#### DsInfo
+https://github.com/oxygen-dioxide/dsinfo
+
+Show informations about a diffsinger voicebank in OpenUtau.
+
 ## For voicebank developers
 #### Diffsinger dataset tools
 https://github.com/openvpi/dataset-tools
