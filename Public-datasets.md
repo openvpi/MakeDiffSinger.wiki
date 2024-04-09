@@ -3,10 +3,13 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |English name|Native name|Has phoneme-level label|
 |-|-|-|
 |[Amaboshi Cipher](https://parapluie2c56m.wixsite.com/mysite/voicebank)|雨星サイファ|√|
+|[ENUNU Kodoku Project](https://github.com/oatsu-gh/enunu_kodoku_singing)|ENUNU蠱毒企画|√|
 |[JSUT](https://sites.google.com/site/shinnosuketakamichi/publication/jsut)||√|
 |[Itako](https://zunko.jp/itadev/login.php)|東北イタコ|√|
 |[Kiritan](https://github.com/mmorise/kiritan_singing)|東北きりたん|√|
+|[Kurotake Kouga](https://drive.google.com/file/d/1fHcvanFSDQEdse2onG_DyYHiB6ZdI1Jn/view)|黒武光河|√|
 |[Namine Ritsu](https://drive.google.com/drive/folders/1XA2cm3UyRpAk_BJb1LTytOWrhjsZKbSN)|波音リツ|√|
+|[Nit070](https://drive.google.com/file/d/1eFYk4HO8JzzkFYpBIzzW7WKsHNFXW-Nh/view)||√|
 |[No.7](https://voiceseven.com/7dev/login.php)||√|
 |[Ofuton P](https://sites.google.com/view/oftn-utagoedb/%E3%83%9B%E3%83%BC%E3%83%A0)|おふとんP|√|
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|√|
@@ -18,10 +21,32 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[M4Singer](https://github.com/M4Singer/M4Singer)||√|
 |[OpenCPOP](https://github.com/wenet-e2e/opencpop)||√|
 
+## Korean
+|English name|Has phoneme-level label|
+|-|-|
+|[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
+
 ## English
 |English name|Has phoneme-level label|
 |-|-|
 |[Alex Floarea](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|√|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
+|[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[TIGER](https://drive.google.com/file/d/1sqvjmGzkpEg3VsG4z2idAZmq0d8s6Odu/view?usp=sharing)|√|
+
+## Spanish
+|English name|Has phoneme-level label|
+|-|-|
+|[Namine Criss](https://drive.google.com/file/d/1Cbt2YNWNiiJg21DEL1T7uDwpCk-fL78p/view?usp=sharing)|√|
+|[Tiny-Italian-Spanish-Dataset](https://github.com/gnloop/Tiny-Italian-Spanish-Dataset)|√|
+
+## Italian
+|English name|Has phoneme-level label|
+|-|-|
+|[Tiny-Italian-Spanish-Dataset](https://github.com/gnloop/Tiny-Italian-Spanish-Dataset)|√|
+
+## French
+|Native name|Has phoneme-level label|
+|-|-|
+|[Petit Millefeuille](https://utaufrance.com/millefeuille-diffsinger/)|√|
