@@ -50,3 +50,8 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |Native name|Has phoneme-level label|
 |-|-|
 |[Petit Millefeuille](https://utaufrance.com/millefeuille-diffsinger/)|√|
+
+## Thai
+|English name|Has phoneme-level label|
+|-|-|
+|[Printto TH Dataset](https://thaids.printmov.com/)|√|
