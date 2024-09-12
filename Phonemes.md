@@ -5,6 +5,11 @@ It is advised to only use ASCII characters and avoid special characters like "{"
 
 However, there are already several phonemizers for Diffsinger in existence. Using a novel system in which every phoneme is represented by a number would mean that every USTx you make in OpenUtau would require changing the name of every note.
 
+## Using special characters as phonemes
+Phenetic systems like X-SAMPA contain a lot of characters that will break your dsdict file such as "@" and "{".
+
+You can escape these special characters in the YAML dsdict file by surrounding the special character with quotation marks. Then, your model will work perfectly with those characters.
+
 ## Remapping Phonemes using the Dict File
 If possible, please add to this section explaining if it is feasible to remap a model so that it can work with default phonemizers. Especially if it can be set to work differently with different phonemizers.
 
