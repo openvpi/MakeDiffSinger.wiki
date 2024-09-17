@@ -33,8 +33,8 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
-|[TIGER](https://drive.google.com/file/d/1sqvjmGzkpEg3VsG4z2idAZmq0d8s6Odu/view?usp=sharing)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
+|[TIGER](https://drive.google.com/file/d/1sqvjmGzkpEg3VsG4z2idAZmq0d8s6Odu/view?usp=sharing)|√|
 
 ## Spanish
 |English name|Has phoneme-level label|
