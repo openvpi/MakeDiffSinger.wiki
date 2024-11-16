@@ -14,6 +14,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Ofuton P](https://sites.google.com/view/oftn-utagoedb/%E3%83%9B%E3%83%BC%E3%83%A0)|おふとんP|√|
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|√|
 |[PJS](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus)||√|
+|[TIGER 2.0](https://drive.google.com/drive/folders/1l1qCxTuKGjihyueI0OG1V6wH23Ecraqi?usp=drive_link)||√|
 
 ## Mandarin Chinese
 |English name|Native name|Has phoneme-level label|
@@ -34,7 +35,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
-|[TIGER](https://drive.google.com/file/d/1sqvjmGzkpEg3VsG4z2idAZmq0d8s6Odu/view?usp=sharing)|√|
+|[TIGER 2.0](https://drive.google.com/drive/folders/1l1qCxTuKGjihyueI0OG1V6wH23Ecraqi?usp=drive_link)|√|
 
 ## Spanish
 |English name|Has phoneme-level label|
