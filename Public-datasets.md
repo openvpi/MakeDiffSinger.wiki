@@ -33,7 +33,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Alex Floarea](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|√|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
-|[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|×|
+|[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|√|
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
 |[TIGER 2.0](https://drive.google.com/drive/folders/1l1qCxTuKGjihyueI0OG1V6wH23Ecraqi?usp=drive_link)|√|
