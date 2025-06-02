@@ -21,6 +21,9 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |-|-|-|
 |[M4Singer](https://github.com/M4Singer/M4Singer)||√|
 |[OpenCPOP](https://github.com/wenet-e2e/opencpop)||√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)||√|
+|[PopCS](https://github.com/MoonInTheRiver/DiffSinger/blob/master/docs/README-SVS-popcs.md)||√|
+|[OpenSinger](https://github.com/Multi-Singer/Multi-Singer.github.io)||×|
 
 ## Korean
 |English name|Has phoneme-level label|
