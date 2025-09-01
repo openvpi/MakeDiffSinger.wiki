@@ -14,7 +14,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Ofuton P](https://sites.google.com/view/oftn-utagoedb/%E3%83%9B%E3%83%BC%E3%83%A0)|おふとんP|√|
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|√|
 |[PJS](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus)||√|
-|[TIGER 2.0](https://drive.google.com/drive/folders/1l1qCxTuKGjihyueI0OG1V6wH23Ecraqi?usp=drive_link)||√|
+|[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)||√|
 
 ## Mandarin Chinese
 |English name|Native name|Has phoneme-level label|
@@ -39,7 +39,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|√|
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
-|[TIGER 2.0](https://drive.google.com/drive/folders/1l1qCxTuKGjihyueI0OG1V6wH23Ecraqi?usp=drive_link)|√|
+|[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)|√|
 
 ## Spanish
 |English name|Has phoneme-level label|
