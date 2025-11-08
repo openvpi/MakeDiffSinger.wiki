@@ -33,7 +33,8 @@ A list of public available singing voice datasets. Feel free to add your dataset
 ## English
 |English name|Has phoneme-level label|
 |-|-|
-|[Alex Floarea](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|√|
+|[Alex Floarea (Legacy)](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|√|
+|[Alex Floarea 2.0](https://www.neodiva.xyz/resources)|√|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|
 |[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|√|
