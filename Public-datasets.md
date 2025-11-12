@@ -24,6 +24,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[GTSinger](https://github.com/AaronZ345/GTSinger)||√|
 |[PopCS](https://github.com/MoonInTheRiver/DiffSinger/blob/master/docs/README-SVS-popcs.md)||√|
 |[OpenSinger](https://github.com/Multi-Singer/Multi-Singer.github.io)||×|
+|[ACV-001](https://github.com/Archivoice/ACV-001)||√|
 
 ## Korean
 |English name|Has phoneme-level label|
@@ -41,6 +42,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
 |[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)|√|
+|[ACV-001](https://github.com/Archivoice/ACV-001)||√|
 
 ## Spanish
 |English name|Has phoneme-level label|
