@@ -64,3 +64,8 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |English name|Has phoneme-level label|
 |-|-|
 |[Printto TH Dataset](https://thaids.printmov.com/)|√|
+
+## Greek
+|English name|Has phoneme-level label|
+|-|-|
+|[Open-Greek-SinginDataset](https://github.com/A-MAIN/Open-Greek-SinginDataset)|√|
