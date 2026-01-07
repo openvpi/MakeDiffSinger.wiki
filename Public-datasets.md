@@ -18,14 +18,14 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[ACV-001](https://github.com/Archivoice/ACV-001)||√|
 
 ## Mandarin Chinese
-|English name|Native name|Has phoneme-level label|
+|English name|Has phoneme-level label|
 |-|-|-|
-|[M4Singer](https://github.com/M4Singer/M4Singer)||√|
-|[OpenCPOP](https://github.com/wenet-e2e/opencpop)||√|
-|[GTSinger](https://github.com/AaronZ345/GTSinger)||√|
-|[PopCS](https://github.com/MoonInTheRiver/DiffSinger/blob/master/docs/README-SVS-popcs.md)||√|
-|[OpenSinger](https://github.com/Multi-Singer/Multi-Singer.github.io)||×|
-|[ACV-001](https://github.com/Archivoice/ACV-001)||√|
+|[M4Singer](https://github.com/M4Singer/M4Singer)|√|
+|[OpenCPOP](https://github.com/wenet-e2e/opencpop)|√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
+|[PopCS](https://github.com/MoonInTheRiver/DiffSinger/blob/master/docs/README-SVS-popcs.md)|√|
+|[OpenSinger](https://github.com/Multi-Singer/Multi-Singer.github.io)|×|
+|[ACV-001](https://github.com/Archivoice/ACV-001)|√|
 
 ## Korean
 |English name|Has phoneme-level label|
