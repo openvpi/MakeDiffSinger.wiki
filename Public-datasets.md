@@ -19,7 +19,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 
 ## Mandarin Chinese
 |English name|Has phoneme-level label|
-|-|-|-|
+|-|-|
 |[M4Singer](https://github.com/M4Singer/M4Singer)|√|
 |[OpenCPOP](https://github.com/wenet-e2e/opencpop)|√|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
