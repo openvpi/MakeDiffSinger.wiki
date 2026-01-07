@@ -15,6 +15,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|√|
 |[PJS](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus)||√|
 |[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)||√|
+|[ACV-001](https://github.com/Archivoice/ACV-001)||√|
 
 ## Mandarin Chinese
 |English name|Native name|Has phoneme-level label|
@@ -30,6 +31,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |English name|Has phoneme-level label|
 |-|-|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
+|[ACV-001](https://github.com/Archivoice/ACV-001)|√|
 
 ## English
 |English name|Has phoneme-level label|
@@ -69,3 +71,13 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |English name|Has phoneme-level label|
 |-|-|
 |[Open-Greek-SinginDataset](https://github.com/A-MAIN/Open-Greek-SinginDataset)|√|
+
+## Taiwanese/Hokkien
+|English name|Has phoneme-level label|
+|-|-|
+|[ACV-001](https://github.com/Archivoice/ACV-001)|√|
+
+## Cantonese
+|English name|Has phoneme-level label|
+|-|-|
+|[ACV-001](https://github.com/Archivoice/ACV-001)|√|
