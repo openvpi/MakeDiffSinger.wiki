@@ -85,5 +85,5 @@ A list of public available singing voice datasets. Feel free to add your dataset
 ## Georgian
 |English name|Has phoneme-level label|
 |-|-|
-|[Georgian Public Dataset V2](https://github.com/aria-na-grande/DiffSinger-Georgian-Multi-Speaker-Dataset/releases/tag/ka_diff2)|?|
+|[Georgian Public Dataset V2](https://github.com/aria-na-grande/DiffSinger-Georgian-Multi-Speaker-Dataset/releases/tag/ka_diff2)|√|
 
