@@ -1,0 +1,1 @@
+[Georgian Public Dataset V2 DL](https://github.com/aria-na-grande/DiffSinger-Georgian-Multi-Speaker-Dataset/releases/tag/ka_diff2) - dataset by [aria-na-grande](https://github.com/[aria-na-grande](https://github.com/aria-na-grande))
