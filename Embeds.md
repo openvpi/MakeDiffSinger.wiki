@@ -1,25 +1,33 @@
 # Embeds
-
-Embeds are optional things that you are able to enable while training that can add extra functionality to your model. The best example is Pitch. Without pitch, your model must be tuned in the same way that an UTAU must be tuned. 
+Embeds are parameters that can be optionally trained in a model for the sake of feature enhancement.
 
 ## Precautions 
+- Training variance embeds together with duration can possibly cause instability in the model. In this case, you may refer to [this document](https://github.com/openvpi/DiffSinger/blob/323a5693245b827caba0ab1a7371fe5ca885b061/docs/BestPractices.md) for best practices for training.
+- Variance embeds (including pitch) may make certain types of vocal modes (such as "Soft", "Power", etc.) less relevant. You can still train both, but the effects might be similar, possibly causing diminished returns.
 
-Enabling too many embeds can cause your model to become unstable. Because of this, the Google Colab will only allow you to select certain combinations of embeds. You can override this by editing the config.yaml file.
+## Variance embeds
+Variance embeds, aside from pitch, will all be exported to the `variance.onnx` file for distribution. Note that pitch uses its own `pitch.onnx` file.
 
-The author of this page does not understand the concept of embeds fully and hopes that someone who does will correct this page in the future.
-
-## Types of Embeds
-### Pitch
-The pitch embed allows your model to use the pitch based on the pitch within your dataset. This only works with Variance models and requires selecting "estimate midi" while preparing your data. 
-
-### Gender
-This was not as much an embed as an option to augment data. It seems to have been removed from the Colab
-
-### Energy and Breathiness
-This was one of the first available embeds. In Synth V, breathiness determines the amount of air flow.
+### Breathiness
+Controls the breathiness of the voice. Higher breathiness will make the voice breathier, lower breathiness will make the voice less so. Has less effect on the "power" of the voice than voicing and energy.
 
 ### Tension
-Tension in Synth V determines how sharp or relaxed a voice will sound. 
+Makes the voice more or less "tense", depending on the parameter value. A higher value also usually adds more power to the voice, along with a somewhat nasal quality.
 
-### Voicing 
-Voicing in Synth V determines whether a voice is singing normally or if it is whispering.
+### Voicing
+Controls the amount of voicing in the voice. A higher value will make add a degree of power to the voice, without the nasal quality of tension. A lower value will create devoicing, in a matter distinct from breathiness, with a more "lax" sound. (**Note:** In order to increase voicing in the OpenUtau software, you must manually edit the maximum value in the Expressions menu of the program.)
+
+### Energy
+Controls the energetic quality of the voice. Higher energy will make the voice sound more energetic, whereas a lower value will make the voice sound more "lax". **Note: this parameter will likely be deprecated in DiffSinger v3. Voicing has a similar effect and is considered more stable.**
+
+### Pitch
+This embed is trained off of the pitch variations in the original data. With this parameter enabled, you can choose to load automatic pitch values into your project file. As mentioned above, pitch will be exported to it's own ONNX-model.
+
+## Acoustic embeds
+Acoustic embeds are present in the acoustic model and aren't exported separately. This counts for both the checkpoints as well as the exported ONNX file.
+
+### Velocity
+Controls the velocity of phonemes, without affecting the duration. A higher value will make phonemes sound more "snappy", whereas a lower value will make them sound more "slurred".
+
+### Gender (random pitch shifting)
+Controls the formant quality of the voice. A higher value will give a "deeper", more masculine quality to the voice, whereas a lower value will make the voice sound more "childlike".
