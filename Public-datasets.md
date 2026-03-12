@@ -50,6 +50,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)|√|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|√|
+|[ACV-002](https://github.com/Archivoice/ACV-002)|√|
 
 ## Spanish
 |English name|Has phoneme-level label|
