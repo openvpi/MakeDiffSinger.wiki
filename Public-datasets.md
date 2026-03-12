@@ -69,10 +69,12 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
 ## German 
+|Native name|Has phoneme-level label|
 |-|-|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
 ## Russian
+|Native name|Has phoneme-level label|
 |-|-|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
