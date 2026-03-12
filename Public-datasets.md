@@ -15,6 +15,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|√|
 |[PJS](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus)||√|
 |[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)||√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)||√|
 |[ACV-001](https://github.com/Archivoice/ACV-001)||√|
 
 ## Mandarin Chinese
@@ -31,6 +32,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |English name|Has phoneme-level label|
 |-|-|
 |[CSD(Children's song dataset)](https://zenodo.org/record/4785016)|×|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|√|
 
 ## English
@@ -44,6 +46,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|√|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|√|
 |[TIGER 2.0](https://drive.google.com/drive/folders/1orcvEp-OC8jiPx0r0pfp65PTFvG0WgRa?usp=sharing)|√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|√|
 
 ## Spanish
@@ -51,16 +54,27 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |-|-|
 |[Namine Criss](https://drive.google.com/file/d/1Cbt2YNWNiiJg21DEL1T7uDwpCk-fL78p/view?usp=sharing)|√|
 |[Tiny-Italian-Spanish-Dataset](https://github.com/gnloop/Tiny-Italian-Spanish-Dataset)|√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
 ## Italian
 |English name|Has phoneme-level label|
 |-|-|
 |[Tiny-Italian-Spanish-Dataset](https://github.com/gnloop/Tiny-Italian-Spanish-Dataset)|√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
 ## French
 |Native name|Has phoneme-level label|
 |-|-|
 |[Petit Millefeuille](https://utaufrance.com/millefeuille-diffsinger/)|√|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
+
+## German 
+|-|-|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
+
+## Russian
+|-|-|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 
 ## Thai
 |English name|Has phoneme-level label|
