@@ -27,6 +27,8 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[PopCS](https://github.com/MoonInTheRiver/DiffSinger/blob/master/docs/README-SVS-popcs.md)|√|
 |[OpenSinger](https://github.com/Multi-Singer/Multi-Singer.github.io)|×|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|√|
+|[ACV-002](https://github.com/Archivoice/ACV-002)|√|
+|[ACV-003](https://github.com/Archivoice/ACV-003)|√|
 
 ## Korean
 |English name|Has phoneme-level label|
