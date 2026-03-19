@@ -27,3 +27,8 @@ If a phoneme used by the phonemizer is not within the model, an error will occur
 ### Japanese
 > Download: OpenUtau Default
 >> Phonemes: [Synth V Japanese Phonemes](https://manual.synthv.info/phonemes/#__tabbed_1_3)
+
+### Brazilian Portuguese
+
+> Download: Openutau Default/ Lunai(with updated phonemizer) / UtauV
+>> Phonemes: [BRAPA](https://github.com/Team-BRAPA/BRAPA/blob/main/SPREADSHEETS/FONEMAS.md) (Authorized by xiao from TEAM BRAPA)
