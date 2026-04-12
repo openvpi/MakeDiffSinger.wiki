@@ -58,7 +58,7 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[Namine Criss](https://drive.google.com/file/d/1Cbt2YNWNiiJg21DEL1T7uDwpCk-fL78p/view?usp=sharing)|√|
 |[Tiny-Italian-Spanish-Dataset](https://github.com/gnloop/Tiny-Italian-Spanish-Dataset)|√|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
-|[Namine Ryoku] (https://drive.google.com/file/d/1tDg4NxUrSi4w67Qiqejvr4wFj9PKUYGj/view?usp=sharing)|√|
+|[Namine Ryoku](https://drive.google.com/file/d/1tDg4NxUrSi4w67Qiqejvr4wFj9PKUYGj/view?usp=sharing)|√|
 
 ## Italian
 |English name|Has phoneme-level label|
