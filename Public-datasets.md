@@ -60,6 +60,11 @@ A list of public available singing voice datasets. Feel free to add your dataset
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|√|
 |[Namine Ryoku](https://drive.google.com/file/d/1tDg4NxUrSi4w67Qiqejvr4wFj9PKUYGj/view?usp=sharing)|√|
 
+## Brazilian Portuguese
+|English name|Has phoneme-level label|
+|-|-|
+|[CoVox](https://www.aesthetics.mpg.de/en/research/department-of-music/news/news-musik-detail-en/article/covox-a-matched-vocal-dataset-for-comparing-singing-and-speech-styles.html)|×|
+
 ## Italian
 |English name|Has phoneme-level label|
 |-|-|
