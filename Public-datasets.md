@@ -44,7 +44,7 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |English name|Has phoneme-level label|License|
 |-|-|-|
 |[Alex Floarea (Legacy)](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS)|✓|[CC BY-NC-SA 4.0](https://github.com/AlexFloareaVT/AlexFloarea-AI-SVS/blob/main/README.md)
-|[Alex Floarea 2.0](https://www.neodiva.xyz/resources)|✓|[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+|[Alex Floarea 2.0](https://www.neodiva.xyz/#resources)|✓|[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 |[CSD](https://zenodo.org/record/4785016)|×|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|×|[Custom ToS](https://cubialpha.wixsite.com/kumivoice/character)|
 |[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|✓|[Custom ToS](https://github.com/CylnaNangong/NGYY_ENG_Dataset/blob/main/README.md)|
