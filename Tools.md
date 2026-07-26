@@ -49,7 +49,7 @@ https://github.com/KakaruHayate/ColorSplitter
 
 Categorize voice samples from a single speaker by timbre
 
-#### DiffSinger_colab_notebook_MLo7
-https://github.com/MLo7Ghinsan/DiffSinger_colab_notebook_MLo7
+#### DiffSinger4Colab
+https://github.com/usamireko/DiffSinger4Colab
 
 A jupyter notebook for training diffsinger voicebanks on Google Colab
