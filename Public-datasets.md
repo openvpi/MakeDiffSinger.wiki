@@ -66,6 +66,7 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |English name|Has phoneme-level label|License|
 |-|-|-|
 |[CoVox](https://www.aesthetics.mpg.de/en/research/department-of-music/news/news-musik-detail-en/article/covox-a-matched-vocal-dataset-for-comparing-singing-and-speech-styles.html)|×|[CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)|
+|[Team BRAPA Public Corpus](https://drive.google.com/file/d/1hzVh7g2hDVyLmnP7xVvgLd2QbhcAhhgh/view)|✓|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)|
 
 ## Italian
 |English name|Has phoneme-level label|License|
@@ -108,3 +109,8 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |English name|Has phoneme-level label|License|
 |-|-|-|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|✓|[CC BY-SA 4.0](https://github.com/Archivoice/ACV-001/blob/main/README.md)|
+
+## Tagalog
+|English name|Has phoneme-level label|License|
+|-|-|-|
+|[Tiny Tagalog Dataset](https://github.com/UtaUtaUtau/tiny-tagalog-dataset)|✓|[CC BY-NC 4.0](https://github.com/UtaUtaUtau/tiny-tagalog-dataset/blob/main/LICENSE-DATASET)|
