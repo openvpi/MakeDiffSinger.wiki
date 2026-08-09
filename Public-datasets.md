@@ -18,6 +18,7 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |[Ofuton P](https://sites.google.com/view/oftn-utagoedb/%E3%83%9B%E3%83%BC%E3%83%A0)|おふとんP|✓|Custom ToS|
 |[Oniku Kurumi](http://onikuru.info/db-download/)|御丹宮くるみ|✓|Custom ToS|
 |[PJS](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus)||✓|[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)|
+|[Tsukuyomi-chan Research Corpus](https://shikuon.weebly.com/research_tyc.html)|つくよみちゃん|✓|Custom ToS|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)||✓|[CC BY-NC-SA 4.0](https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md)|
 |[ACV-001](https://github.com/Archivoice/ACV-001)||✓|[CC BY-SA 4.0](https://github.com/Archivoice/ACV-001/blob/main/README.md)|
 
