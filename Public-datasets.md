@@ -114,5 +114,5 @@ Please be sure to review each dataset's license carefully, as there may be addit
 ## Tagalog
 |English name|Has phoneme-level label|License|
 |-|-|-|
-|[LIEE Filipino Singing Corpus](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis)|✓|[CC BY-NC 4.0](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis/blob/main/README.md)|
+|[LIEE Filipino Singing Corpus](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis)|✓|[CC BY-SA 4.0](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis/blob/main/README.md)|
 |[Tiny Tagalog Dataset](https://github.com/UtaUtaUtau/tiny-tagalog-dataset)|✓|[CC BY-NC 4.0](https://github.com/UtaUtaUtau/tiny-tagalog-dataset/blob/main/LICENSE-DATASET)|
