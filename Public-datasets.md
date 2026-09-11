@@ -87,9 +87,10 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|✓|[CC BY-NC-SA 4.0](https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md)|
 
 ## Russian
-|Native name|Has phoneme-level label|License|
-|-|-|-|
-|[GTSinger](https://github.com/AaronZ345/GTSinger)|✓|[CC BY-NC-SA 4.0](https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md)|
+|English name|Native name|Has phoneme-level label|License|
+|-|-|-|-|
+|[GTSinger](https://github.com/AaronZ345/GTSinger)|GTSinger|✓|[CC BY-NC-SA 4.0](https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md)|
+|[Daichi Yoshida](https://daichi-yoshida.vercel.app/dataset)|吉田大地|✓|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)|
 
 ## Thai
 |English name|Has phoneme-level label|License|
