@@ -37,7 +37,7 @@ Please be sure to review each dataset's license carefully, as there may be addit
 ## Korean
 |English name|Has phoneme-level label|License|
 |-|-|-|
-|[CSD](https://zenodo.org/record/4785016)|✓ with relabel by heta-tan [here](https://drive.google.com/file/d/1loh3AYkHoiyty0SW642kqE6-h4mRuchy/view)|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)|
+|[CSD](https://zenodo.org/record/4785016)|✓ with relabel by heta-tan [here](https://drive.google.com/file/d/12_h5huFT1uhWEOglOQvOJAs-MIQ4NOfv/view)|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)|
 |[GTSinger](https://github.com/AaronZ345/GTSinger)|✓|[CC BY-NC-SA 4.0](https://github.com/AaronZ345/GTSinger/blob/main/dataset_license.md)|
 |[ACV-001](https://github.com/Archivoice/ACV-001)|✓|[CC BY-SA 4.0](https://github.com/Archivoice/ACV-003/blob/main/README.md)|
 |[Sds-Korean-Singing-Dataset](https://github.com/SODAsoo07/Sds-Korean-Singing-Dataset)|✓|[Custom ToS](https://github.com/SODAsoo07/Sds-Korean-Singing-Dataset/blob/main/README.md)|
