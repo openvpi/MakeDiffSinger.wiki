@@ -119,3 +119,8 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |-|-|-|
 |[LIEE Filipino Singing Corpus](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis)|✓|[CC BY-SA 4.0](https://github.com/julieraptor/LIEE-Filipino-Singing-Corpus-for-Singing-Voice-Synthesis/blob/main/README.md)|
 |[Tiny Tagalog Dataset](https://github.com/UtaUtaUtau/tiny-tagalog-dataset)|✓|[CC BY-NC 4.0](https://github.com/UtaUtaUtau/tiny-tagalog-dataset/blob/main/LICENSE-DATASET)|
+
+## Vietnamese
+|English name|Has phoneme-level label|License|
+|-|-|-|
+|[ViCa](https://github.com/apleGitHub/ViCa)|✓|[CC BY 4.0](https://github.com/apleGitHub/ViCa/blob/main/README.md#-license-)|
