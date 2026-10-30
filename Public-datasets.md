@@ -12,6 +12,8 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |[Itako](https://zunko.jp/itadev/login.php)|東北イタコ|✓|Custom ToS|
 |[Kiritan](https://github.com/mmorise/kiritan_singing)|東北きりたん|✓|Custom ToS|
 |[Kurotake Kouga](https://drive.google.com/file/d/1fHcvanFSDQEdse2onG_DyYHiB6ZdI1Jn/view)|黒武光河|✓|[Custom ToS](https://atsuya19960924.wixsite.com/akasubaru/read-me)|
+| [Lem Singing Corpus](https://huggingface.co/datasets/wik-wav/lem-singing-corpus) | 澪夢レム | ✓ | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Lem Singing Corpus — Synthetic](https://huggingface.co/datasets/wik-wav/lem-singing-corpus-synthetic) | 澪夢レム | ✓ | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 |[Namine Ritsu](https://drive.google.com/drive/folders/1XA2cm3UyRpAk_BJb1LTytOWrhjsZKbSN)|波音リツ|✓|[Custom ToS](https://drive.google.com/file/d/1pDZrToxkoUl0lBG2XGf2vCkFNv_dJ8N2/view?usp=sharing)|
 |[Nit070](https://drive.google.com/file/d/1eFYk4HO8JzzkFYpBIzzW7WKsHNFXW-Nh/view)||✓|[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)|
 |[No.7](https://voiceseven.com/7dev/login.php)||✓|Custom ToS|
@@ -49,6 +51,8 @@ Please be sure to review each dataset's license carefully, as there may be addit
 |[Alex Floarea 2.0](https://www.neodiva.xyz/#resources)|✓|[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 |[CSD](https://zenodo.org/record/4785016)|×|[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)|
 |[Hitsune Kumi](https://cubialpha.wixsite.com/kumivoice/extra)|✓ (partially)|[Custom ToS](https://cubialpha.wixsite.com/kumivoice/character)|
+| [Lem Singing Corpus](https://huggingface.co/datasets/wik-wav/lem-singing-corpus) | ✓ | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Lem Singing Corpus — Synthetic](https://huggingface.co/datasets/wik-wav/lem-singing-corpus-synthetic) | ✓ | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 |[Nangong Yan & Yu](https://github.com/CylnaNangong/NGYY_ENG_Dataset)|✓|[Custom ToS](https://github.com/CylnaNangong/NGYY_ENG_Dataset/blob/main/README.md)|
 |[NUS-48E](https://drive.google.com/open?id=12pP9uUl0HTVANU3IPLnumTJiRjPtVUMx)|✓|[Custom ToS](https://drive.google.com/file/d/1dO5Zo8qsMM2NdnNr1RfvrLThs-2kBYjO/view?usp=sharing)|
 |[Project AI❤dol](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset)|✓|[CC BY-SA 4.0](https://github.com/lottev1991/Project-AIdol-Public-English-Dataset/blob/master/LICENSE)|
