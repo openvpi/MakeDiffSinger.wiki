@@ -102,7 +102,7 @@ Please be sure to review each dataset's license carefully, as there may be addit
 ## Greek
 |English name|Has phoneme-level label|License|
 |-|-|-|
-|[Open-Greek-SinginDataset](https://github.com/A-MAIN/Open-Greek-SinginDataset)|✓|[CC BY-NC-SA 4.0](https://github.com/A-MAIN/Open-Greek-SinginDataset/blob/main/README.md)|
+|[Open-Greek-SinginDataset](https://github.com/A-MAIN/Open-Greek-SinginDataset)|✓|[CC BY-NC 4.0](https://github.com/A-MAIN/Open-Greek-SinginDataset/blob/main/README.md)|
 
 ## Taiwanese/Hokkien 
 |English name|Has phoneme-level label|License|
